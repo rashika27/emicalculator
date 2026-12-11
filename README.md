@@ -3,7 +3,7 @@
 A loan EMI calculator built with React and TypeScript. Enter a loan amount, interest rate and tenure, or drag the sliders, and see the monthly EMI, total interest and total payable update live.
 
 
-
+# Link - https://emicalculator-nu-lime.vercel.app/
 ![alt text](image-1.png)
 ## Features
 
